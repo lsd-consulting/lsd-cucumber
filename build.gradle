@@ -31,8 +31,8 @@ dependencies {
     implementation 'io.cucumber:cucumber-plugin:7.34.9'
 
     testImplementation 'org.assertj:assertj-core:3.27.7'
-    testImplementation 'com.approvaltests:approvaltests:31.1.0'
-    testImplementation 'org.mockito:mockito-core:5.24.0'
+    testImplementation 'com.approvaltests:approvaltests:31.3.0'
+    testImplementation 'org.mockito:mockito-core:5.25.0'
     testImplementation 'io.cucumber:cucumber-java8:8.1.0'
     testImplementation 'io.cucumber:cucumber-junit-platform-engine:8.1.0'
     testImplementation 'org.junit.platform:junit-platform-suite-engine:6.1.3'
